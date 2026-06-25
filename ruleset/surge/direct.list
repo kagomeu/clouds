@@ -17,7 +17,6 @@ DOMAIN-SUFFIX,aikanbot.com
 DOMAIN-SUFFIX,test-ipv6.com
 DOMAIN-SUFFIX,macked.app
 DOMAIN-SUFFIX,deepseek.com
-
 PROCESS-NAME,"QQ Helper"
 PROCESS-NAME,QQ
 PROCESS-NAME,"哔哩哔哩 Helper"
@@ -27,3 +26,6 @@ PROCESS-NAME,"biliLive-tools Helper"
 DOMAIN-SUFFIX,readfrog.app
 DOMAIN,github.boki.moe
 DOMAIN-SUFFIX,cup.com.cn
+DOMAIN-SUFFIX,macked.site
+DOMAIN-SUFFIX,natchecker.com
+DOMAIN,ghcr.milu.moe
